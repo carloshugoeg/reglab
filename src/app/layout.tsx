@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Laboratorio de Expresiones Regulares",
+  title: "RegLab",
   description:
-    "Valida expresiones regulares y visualiza sus coincidencias sobre un texto de ejemplo.",
+    "Valida expresiones regulares y visualiza sus coincidencias sobre un texto de ejemplo. Hecho por Carlos Hugo Escobar Gómez para el curso de Lenguajes Formales y Autómatas.",
 };
 
 export default function RootLayout({

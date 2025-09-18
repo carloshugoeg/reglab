@@ -268,7 +268,7 @@ function construirResultado(texto: string, expresion: string): Resultado {
 }
 
 export default function Home() {
-  const [expresion, setExpresion] = useState("\\d+");
+  const [expresion, setExpresion] = useState("(\\d+)");
   const [texto, setTexto] = useState(
     [
       "Hoy es 03/09/2025 y tenemos clase.",
@@ -313,7 +313,7 @@ export default function Home() {
       <section className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-6 py-10">
         <div className="space-y-2">
           <h1 className="text-3xl font-semibold tracking-tight">
-            Laboratorio de Expresiones Regulares
+            REGLAB | Validador de Expresiones Regulares
           </h1>
           <p className="text-muted-foreground">
             Comprueba si tu expresión regular es válida y visualiza las
@@ -361,7 +361,7 @@ export default function Home() {
                 Analizar
               </Button>
               <p className="text-sm text-muted-foreground">
-                Operadores admitidos: ., *, +, ?, |, (), [], \d, \w, \s.
+                Operadores admitidos: ., *, +, ?, |, (), [], \d, \w, \s, ^.
               </p>
             </div>
             {mensajeError && (
@@ -428,6 +428,10 @@ export default function Home() {
             </Card>
           </div>
         )}
+         <Label htmlFor="regex">Autor: Carlos Hugo Escobar Gómez para el curso de Lenguajes Formales y Automatas impartido por Ing. Jorge Tello </Label>
+         <p className="text-muted-foreground">
+           Tech Stach = [Next.js, TypeScript, React, TailwindCSS, shadcn/ui].
+         </p>
       </section>
     </main>
   );
